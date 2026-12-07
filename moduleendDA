@@ -1,0 +1,83 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyP5cxsraZ73q+GQLHZye4oE",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/rathikasekar77-a11y/pythonda-moduleend/blob/main/moduleendDA\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "id": "uX5ftV2TZ3Dq"
+      },
+      "outputs": [],
+      "source": [
+        "import pandas as pd\n",
+        "import numpy as np\n",
+        "import matplotlib.pyplot as plt\n",
+        "import seaborn as sns"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "df = pd.read_csv(\"/tmp/sample/social_media_engagement_5000.csv\")\n",
+        "print(df.head(2))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "hNnv8ifJazRz",
+        "outputId": "eca21fea-52d2-4ece-daf1-9600ec6e09ed"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "   user_id   age  gender country  post_id post_type post_category    likes  \\\n",
+            "0    25795  43.0  Female  Brazil   496713     image       fitness   7011.0   \n",
+            "1    10860  33.0    Male  Brazil   157326      reel          food  11750.0   \n",
+            "\n",
+            "   comments  shares  watch_time_sec  impression_count   posted_at  \\\n",
+            "0     354.0  1157.0            5726             44650  17-12-2022   \n",
+            "1    2606.0  1807.0            5947             80216  02-06-2023   \n",
+            "\n",
+            "   follower_count  is_verified device_type sentiment               hashtags  \\\n",
+            "0           81734        False      mobile  negative  #foodie #travel #love   \n",
+            "1            5963        False      mobile  negative               #fitness   \n",
+            "\n",
+            "   engagement_rate  \n",
+            "0         0.190862  \n",
+            "1         0.201493  \n"
+          ]
+        }
+      ]
+    }
+  ]
+}
